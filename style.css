@@ -1,0 +1,86 @@
+body{
+    background-image: url(./img/winter-snow.jpg);
+}
+
+.rubrik{
+    margin-top: 30px;
+    margin-bottom: 30px;
+    border: 0px;
+    font-size: 40px;
+    background-color: gray;
+    color: lightgray;
+    font-weight: bold;
+    border-style: solid;
+    text-align: center;
+    margin-left: 37%;
+    margin-right: 37%;
+}
+
+.santa{
+    height: 100px;
+    width: 100px;
+    content: url(./img/santa_small.png);
+}
+.santaleft{
+    float: left;
+}
+.santaright{
+    float: right;
+}
+
+.first{
+    border: 7px;
+    border-style: solid;
+}
+.second{
+    margin-top: 5px;
+    border: 1.5px;
+    border-color: yellow;
+    border-style: solid;
+    background-color: gray;
+    color: white;
+    margin-left: 35%;
+    margin-right: 35%;
+}
+#red_li{
+    background-color: white;
+    color: red;
+    margin-right: 55%;
+}
+#yellow_li{
+    background-color: gold;
+    margin-right: 55%;
+}
+.third{
+    margin-top: 50px;
+    border: 4px solid black;
+    margin-left: 30.7%;
+    margin-right: 30.7%;
+}
+table, th, td{
+    border: 1.5px solid red;
+    background-color: beige;
+    font-size: 20px;
+    text-align: center;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+.normal_td{
+    font-weight: bold;
+    font-size: 30px;
+}
+.normal_th{
+    background-color: lightgray;
+}
+.special_td{
+    font-weight: bold;
+    font-size: 30px;
+    color: orangered;
+}
+
+.fourth{
+    border: 5px solid black;
+    margin-top: 30px;
+    margin-left: 33%;
+    margin-right: 33%;
+}
